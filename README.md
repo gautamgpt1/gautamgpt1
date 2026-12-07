@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Gautam Gupta: apps for phones and desktops, like video calls over Bluetooth" width="100%">
+<img src="assets/banner.svg" alt="Gautam Gupta: from video calls over Bluetooth to AI, dev tools and games" width="100%">
 
 <a href="https://github.com/gautamgpt1"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Mobile+%E2%86%92+encrypted+calls+over+Bluetooth%2C+no+internet;Desktop+%E2%86%92+a+crypto+companion+for+Windows;Dev+tools+%E2%86%92+for+Claude+Code%2C+Codex+%26+Gemini+CLI" alt="Typing intro"></a>
 
