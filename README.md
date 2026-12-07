@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Gautam Gupta: tech enthusiast who builds whatever sparks an idea" width="100%">
+<img src="assets/banner.svg" alt="Gautam Gupta: apps for phones and desktops, like video calls over Bluetooth" width="100%">
 
-<a href="https://github.com/gautamgpt1"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Mobile+%E2%86%92+encrypted+calls+over+Bluetooth%2C+no+internet;Desktop+%E2%86%92+a+crypto+companion+for+Windows;Dev+tools+%E2%86%92+for+Claude+Code%2C+Codex+%26+Gemini+CLI;Next+%E2%86%92+whatever+idea+won%27t+leave+me+alone+%F0%9F%92%A1" alt="Typing intro"></a>
+<a href="https://github.com/gautamgpt1"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Mobile+%E2%86%92+encrypted+calls+over+Bluetooth%2C+no+internet;Desktop+%E2%86%92+a+crypto+companion+for+Windows;Dev+tools+%E2%86%92+for+Claude+Code%2C+Codex+%26+Gemini+CLI" alt="Typing intro"></a>
 
 <p>
   <a href="https://www.linkedin.com/in/gautam-gupta11"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -24,6 +24,10 @@
 
 <b>Encrypted voice &amp; video calls and live streams between phones and laptops over a Bluetooth mesh.</b><br>
 No internet, no SIM, no servers. Built for internet shutdowns, disasters and off-grid use.
+<br><br>
+<a href="https://youtu.be/W28Yt06zv7M"><b>▶️ Watch the five-phone demo</b></a>
+<br><br>
+Featured by <a href="https://hackaday.com/2026/10/25/mesh-network-telephony-over-bluetooth-on-android-phones/">Hackaday</a>, LockerGnome, Samwise Makers' News and Product Hunt's newsletter · #20 Product of the Day
 
 <br><br>
 
